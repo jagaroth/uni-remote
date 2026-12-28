@@ -1,6 +1,7 @@
 *** UNI-Remote ***  
-A universal remote for the Lilygo T-Ember CC1101  
-     
+A universal remote for the Lilygo T-Ember CC1101
+Jus Godden 2026 (IR and Sub-Ghz engine adapted from Bruce firmware for cross compatibility)
+ 
 This Universal Remote has a feature that can be used when not knowing the exact make and model of a target device. This is achieved by automatically performing the same chosen function/button for every similar devices recorded in the storage.
 
 There is also a fun “Sonic Probe” option, that when enabled, as long as the files are set up correctly for the SD Card, the firmware will play brief Doctor Who style sonic screwdriver like sounds when selecting menu items!  

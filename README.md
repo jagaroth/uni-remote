@@ -1,5 +1,5 @@
-*** UNI-Remote ***  
-A universal remote for the Lilygo T-Ember CC1101
+*** UNI-Remote *** version 2026.12.28.1
+An automated universal remote for the Lilygo T-Ember CC1101
 
 Jus Godden 2026 (IR and Sub-Ghz engine adapted from Bruce firmware)
  

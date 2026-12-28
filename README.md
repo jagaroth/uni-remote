@@ -1,14 +1,18 @@
 *** UNI-Remote ***  
-  A universal remote for the Lilygo T-Ember CC1101  
+A universal remote for the Lilygo T-Ember CC1101  
      
-  This Universal Remote has a feature that can be used when not knowing the exact make and model of a target device.    
-  There is also a fun “Sonic Probe” option, that when enabled, as long as the files are set up correctly for the SD Card, the firmware will play brief Doctor Who style sonic screwdriver like sounds when selecting menu items!  
+This Universal Remote has a feature that can be used when not knowing the exact make and model of a target device. This is achieved by automatically performing the same chosen function/button for every similar devices recorded in the storage.
+
+There is also a fun “Sonic Probe” option, that when enabled, as long as the files are set up correctly for the SD Card, the firmware will play brief Doctor Who style sonic screwdriver like sounds when selecting menu items!  
+  
 Installation instructions: After flashing the firmware to the Lilygo T-Embed or installing using M5 Launcher. Also download and extract the "FILES_FOR_SD_CARD.zip". Place the extracted "remotes" folder onto the main/root directory of the SD Card.  
+
 Youtube video example of the firmware in action... [https://youtu.be/Edhy551fb2Q](https://youtu.be/Edhy551fb2Q "https://youtu.be/Edhy551fb2Q")  
+
 Regarding the automatic universal remote feature, for example, you can select “TV’s” and select “Off” and the app will send the “Off” signal for all the models in the database in the hope that one of the models in the database matches the target television.  
      
-  It will do this for either infrared controlled devices as well as rf/sub-ghz controlled devices.  
-   Unlike other applications that provide a similar automatic feature, as long as you have the correct files for the SD Card in place, it will support this feature for a much wider array of devices. And you can capture additional remotes and signals to quickly add them to this automatic universal remote feature.  
+It will do this for either infrared controlled devices as well as rf/sub-ghz controlled devices.  
+Unlike other applications that provide a similar automatic feature, as long as you have the correct files for the SD Card in place, it will support this feature for a much wider array of devices. And you can capture additional remotes and signals to quickly add them to this automatic universal remote feature.  
      
   If you do happen to know the exact model of the target device, you can select just the correct device from the database instead. Thus not needing to wait for the automatic universal remote feature to complete when you know exactly which brand or model to select.  
      

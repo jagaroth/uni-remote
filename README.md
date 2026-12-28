@@ -1,7 +1,6 @@
 *** UNI-Remote ***  
 A universal remote for the Lilygo T-Ember CC1101
-
-Jus Godden 2026 (IR and Sub-Ghz engine adapted from Bruce firmware for cross compatibility)
+Jus Godden 2026 (IR and Sub-Ghz engine adapted from Bruce firmware)
  
 This Universal Remote has a feature that can be used when not knowing the exact make and model of a target device. This is achieved by automatically performing the same chosen function/button for every similar devices recorded in the storage.
 

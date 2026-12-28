@@ -1,0 +1,16 @@
+option: Alarm
+type: END
+command: alarm
+#
+option: Lock
+type: END
+command: lock
+#
+option: Unlock
+type: END
+command: unlock
+#
+option: Trunk
+type: END
+command: trunk
+#

@@ -1,0 +1,44 @@
+option: Power
+type: PART
+command: power
+command: on
+command: ON
+command:  Power
+#
+option: Off
+type: PART
+command: OFF
+#
+option: Mode
+type: PART
+command: mode
+#
+option: Intensity
+type: PART
+command: intensity
+command: level
+#
+option: Up
+type: PART
+command: up
+#
+option: Down
+type: PART
+command: down
+#
+option: lfrec
+type: PART
+command: lfrec
+#
+option: mfrec
+type: PART
+command: mfrec
+#
+option: Trigger all Bp
+type: PART
+command: Bp
+#
+option: Other
+type: PART
+command: Sextoy
+#

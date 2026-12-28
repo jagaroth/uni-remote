@@ -1,0 +1,16 @@
+option: Up
+type: PART
+command: Up
+#
+option: Down
+type: PART
+command: Down
+#
+option: Stop
+type: PART
+command: Stop
+#
+option: Trigger All Tor
+type: PART
+command: Tor
+#

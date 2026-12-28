@@ -1,0 +1,131 @@
+option: Power
+command: POWER
+command: Power
+#
+option: Pan_up
+command: Pan_up
+#
+option: Pan_down
+command: Pan_down
+#
+option: Pan_left
+command: Pan_left
+command: Left
+#
+option: Pan_right
+command: Pan_right
+command: Right
+#
+option: Zoom_in_slow
+command: Zoom_in_slw
+command: Zoom_in
+#
+option: Zoom_out_slow
+command: Zoom_out_slow
+command: Zoom_out
+#
+option: Zoom_in_fast
+command: Zoom_in_fast
+#
+option: Zoom_out_fast
+command: Zoom_out_fast
+#
+option: Focus_far
+command: Focus_far
+#
+option: Focus_near
+command: Focus_near
+#
+option: Auto_focus
+command: Auto_focus
+#
+option: Menu
+command: Menu
+#
+option: Mode_Select
+command: Mode_Select
+#
+option: Dev
+command: Dev
+#
+option: Record
+command: Record
+#
+option: Play
+command: Play
+#
+option: Previous
+command: Prev
+#
+option: Info
+command: Info
+#
+option: VOiP/MON
+command: VOiP/MON
+#
+option: PTZ
+fommand: PTZ
+#
+option: ESC
+command: ESC
+#
+option: Bk-Pause
+command: Bk-Pause
+#
+option: Stop
+command: Stop
+#
+option: Plus
+command: Plus
+#
+option: Minus
+command: Minus
+#
+option: F1
+command: F1
+#
+option: F2
+command: F2
+#
+option: Edit
+command: Edit
+#
+option: A
+command: A
+#
+option: 0
+command: 0
+#
+option: 1
+command: 1
+#
+option: 2
+command: 2
+#
+option: 3
+command: 3
+#
+option: 4
+command: 4
+#
+option: 5
+command: 5
+#
+option: 6
+command: 6
+#
+option: 7
+command: 7
+#
+option: 8
+command: 8
+#
+option: 9
+command: 9
+#
+option: Enter-PP
+command: Enter-PP
+#
+option: Video_Select
+command: Video_Select
+

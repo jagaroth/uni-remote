@@ -1,0 +1,132 @@
+option: Power
+command: Power
+command: ON
+#
+option: Fan Speed
+command: Fan_Speed
+command: Speed
+#
+option: Mute
+command: Mute
+#
+option: Auto
+command: Auto
+command: Hygro_Auto
+#
+option: Cold
+command: Cold
+command: Cool
+#
+option: Fan+
+command: Fan+
+command: Fan_up
+command: Fan +
+#
+option: Fan-
+command: Fan-
+command: Fan_dn
+command: Fan_down
+command: Fan -
+#
+option: Heat+
+command: Heat+
+#
+option: Heat-
+command: Heat-
+#
+option: Oscillate
+command: Oscillate
+command: SWING
+command: Rotate
+#
+option: Straight
+command: Straight
+#
+option: Diffuse
+command: Diffuse
+#
+option: Timer
+command: Timer
+#
+option: Timer on
+command: Timer_on
+#
+option: Timer_off
+command: Timer_off
+#
+option: Time up
+command: Time_up
+#
+option: Time_down
+command: Time_down
+#
+option: Night
+command: Night
+command: Night_Mode
+#
+option: Info
+command: Info
+#
+option: Heat hi
+command: Heat_hi
+#
+option: Heat lo
+command: Heat_lo
+#
+option: Off
+command: OFF
+#
+option: Temp+
+command: TEMP+
+command: Increase
+#
+option: Temp-
+command: TEMP-
+command: Decrease
+#
+option: Direction
+command: Direction
+#
+option: Hygro+
+command: Hygro+
+#
+option: Hygro-
+command: Hygro-
+#
+option: 1
+command: 1
+#
+option: 2
+command: 2
+#
+option: 3
+command: 3
+#
+option: 4
+command: 4
+#
+option: 5
+command: 5
+#
+option: 6
+command: 6
+#
+option: Mode
+command: Mode
+#
+option: Mood light
+command: Mood_light
+#
+option: Ion generator
+command: Ion_generator
+command: Ion
+#
+option: Brightness
+command: Brightness
+#
+option: TURBO
+command: TURBO
+#
+option: Plasma
+command: Plasma
+#

@@ -1,0 +1,27 @@
+option: Power
+command: Power
+command: On/Off
+command: POWER
+#
+option: Fan
+command: Fan
+#
+option: Up+
+command: Up
+command: Plus
+command: TEMP+
+command: +
+command: Heat_up
+#
+option: Down-
+command: Down
+command: Minus
+command: TEMP-
+command: -
+command: Heat_down
+#
+option: Mode
+command: Mode
+#
+option: Rotate
+command: Rotate

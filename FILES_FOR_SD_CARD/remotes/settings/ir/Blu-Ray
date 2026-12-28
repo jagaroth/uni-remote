@@ -1,0 +1,415 @@
+option: Power
+command: Power
+#
+option: Eject
+command: Eject
+command: Open/Close
+command: Open_Close
+command: Close CD
+#
+option: Prev
+command: Prev
+command: Back
+command: Exit
+command: Previous
+command: Return
+#
+option: Next
+command: Next
+#
+option: Cancel
+command: Cancel
+#
+option: Ok
+command: Ok
+#
+option: Down
+command: Down
+#
+option: Up
+command: Up
+#
+option: Right
+command: Right
+#
+option: Left
+command: Left
+#
+option: Play
+command: Play
+#
+option: Pause
+command: Pause
+#
+option: Stop
+command: Stop
+#
+option: Fast back
+command: Fast_ba
+command: Skip_Back
+command: Rew
+command: Backward
+command: SkipBack
+command: Rewind
+command: Reverse
+command: Rewind
+#
+option: Fast forward
+command: Fast_fo
+command: Skip_Fwd
+command: FF
+command: Forward
+command: SkipForward
+command: FastForward
+command: Fast_Forward
+command: Fast Forward
+#
+option: Scan_Back
+command: Scan_Back
+command: ScanBack
+#
+option: Scan_Fwd
+command: Scan_Fwd
+command: ScanForward
+#
+option: Skip
+command: Skip
+#
+option: Search
+command: Search
+#
+option: Audio
+command: Audio
+#
+option: Volume up
+command: Vol_up
+command: VOL+
+command: VolUp
+command: TV_Vol+
+command: TV_Vol_Up
+command: Vol Up
+#
+option: Vol down
+command: Vol_dn
+command: VOL-
+command: VolDown
+command: TV_Vol-
+command: TV_Vol_Dn
+command: Vol Down
+#
+option: Home
+command: Home
+#
+option: Subtitle
+command: Subtitle
+command: Substile
+#
+option: 1
+command: 1
+#
+option: 2
+command: 2
+#
+option: 3
+command: 3
+#
+option: 4
+command: 4
+#
+option: 5
+command: 5
+#
+option: 6
+command: 6
+#
+option: 7
+command: 7
+#
+option: 8
+command: 8
+#
+option: 9
+command: 9
+#
+option: 0
+command: 0
+#
+option: Input
+command: Input
+command: TV_Input
+command: Imput
+#
+option: TV Power
+command: Tv_Power
+command: TV Power
+command: Tv On
+#
+option: Ch_next
+command: Ch_next
+command: Next_Ch
+command: Ch+
+#
+option: Ch_prev
+command: Ch_prev
+command: Prev_Ch
+command: Ch-
+#
+option: Chptr_next
+command: Chptr_next
+#
+option: Chpter_back
+command: Chpter_back
+#
+option: Info
+command: Info
+command: Info_menu
+command: Status
+command: Display
+#
+option: Mute
+command: Mute
+command: Muting
+#
+option: Enter
+command: Enter
+command: Ok
+#
+option: R
+command: R
+command: Red
+#
+option: G
+command: G
+command: Green
+#
+option: Y
+command: Y
+command: Yellow
+#
+option: B
+command: B
+command: Blue
+#
+option: Clear
+command: Clear
+#
+option: Disk_Menu
+command: Disk_Menu
+command: DiscMenu
+command: Disc Menu
+#
+option: Menu
+command: Menu
+command: Topmenu
+command: Popup
+command: Options
+command: Top_menu
+command: Tools
+command: Settings
+command: Top Menu
+#
+option: PopUpMenu
+command: PopUpMenu
+command: PopUp
+command: PopUpMenu
+command: PopUp
+command: Popup_Menu
+command: Pop Up/Menu
+command: Pop Up Menu
+command: Pop_up_menu
+#
+option: Zoom
+command: Zoom
+#
+option: Marker
+command: Marker
+#
+option: Title/Pop-Pup
+command: Title/Pop-Pup
+command: TitlePopup
+command: Popup/Title Menu
+command: Title
+command: Title_popup
+command: TitleMenu
+#
+option: Repeat/Replay
+command: Repeat
+command: Replay
+#
+option: Function
+command: Function
+#
+option: Optical
+command: Optical
+command: Optical_TVSound
+#
+option: Speaker_Level
+command: Speaker_Level
+command: SpeakerLevel
+#
+option: Sound_Effect
+command: Sound_Effect
+command: SoundEffect
+#
+option: Input
+command: Input
+command: TV_Input
+command: Source
+command: TV Input
+#
+option: Option
+command: Option
+#
+option: Record
+command: Record
+command: Rec
+#
+option: Sleep
+command: Sleep
+#
+option: Asterisk1
+command: Asterisk1
+#
+option: Asterisk2
+command: Asterisk2
+#
+option: Setup
+command: Setup
+#
+option: PureAudio
+command: PureAudio
+#
+option: Netflix
+command: Netflix
+#
+option: Vudu
+command: Vudu
+#
+option: PgUp
+command: PgUp
+command: PageUp
+#
+option: PgDwn
+command: PgDwn
+command: PageDown
+#
+option: Goto
+command: Goto
+#
+option: Dimmer
+command: Dimmer
+#
+option: ABReplay
+command: ABReplay
+#
+option: Darbee
+command: Darbee
+#
+option: Resolution
+command: Resolution
+#
+option: Light
+command: Light
+#
+option: Miracast
+command: Miracast
+#
+option: Internet
+command: Internet
+command: Net_service
+#
+option: YouTube
+command: YouTube
+#
+option: -
+command: -
+#
+option: Pre_CH
+command: Pre_CH
+#
+option: CH_List
+command: CH_List
+#
+option: Guide
+command: Guide
+#
+option: A
+command: A
+#
+option: B
+command: B
+#
+option: C
+command: C
+#
+option: D
+command: D
+#
+option: E
+command: E
+#
+option: E_Manual
+command: E_Manual
+#
+option: P_Size
+command: P_Size
+#
+option: CC_VD
+command: CC_VD
+#
+option: Smart Hub
+commsand: Smart Hub
+#
+option: Mode
+command: Mode
+#
+option: List
+command: List
+#
+option: Favorite
+command: Favorite
+command: Bookmark
+#
+option: Angle
+command: Angle
+#
+option: Time
+command: Time
+#
+option: Theater
+command: Theater
+#
+option: Advance
+command: Advance
+#
+option: Sen
+command: Sen
+#
+option: Center
+command: Center
+#
+option: Bluetooth
+command: Bluetooth
+#
+option: MC
+command: MC
+#
+option: AB
+command: AB
+#
+option: HDMI
+command: HDMI
+#
+option: OSC
+command: OSC
+#
+option: PIP
+command: PIP
+#
+option: Program
+command: Program
+#
+option: Digest
+command: Digest
+#
+

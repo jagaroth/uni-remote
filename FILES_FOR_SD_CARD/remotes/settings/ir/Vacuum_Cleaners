@@ -1,0 +1,144 @@
+option: Start_Pause
+command: Start_Pause
+command: Stop_start
+command: Start_stop
+command: Start/Pause
+command: Play/Pause
+command: Play
+command: Pause
+command: Start
+#
+option: On/Off
+command: On/Off
+command: POWER
+#
+option: Forward
+command: Forward
+command: Fwd
+#
+option: Left
+command: Left
+#
+option: Right
+command: Right
+#
+option: Reverse
+command: Reverse
+command: Backward
+#
+option: Max
+command: Max
+command: Turbo
+command: Hyperdrive
+#
+option: Min/Mid
+command: Min/Mid
+#
+option: Time_Scheduling
+command: Time_Scheduling
+command: Time
+command: EditSchedule
+#
+option: Set_current_time
+command: Set_current_time
+command: EditTime
+#
+option: Spot_clean
+command: Spot
+command: Spot_clean
+command: Clean
+#
+option: Home
+command: Home
+command: Homing_beacon
+command: Recharge
+#
+option: Edge_clean
+command: Edge
+command Edge_clean
+command: PerimiterClean
+#
+option: Charge
+command: Charge
+#
+option: Auto
+command: Auto
+#
+option: Up
+command: Up
+#
+option: Down
+command: Down
+#
+option: Single_room_clean
+command: Single_room_clean
+#
+option: Base
+command: Base
+#
+option: Mode
+command: Mode
+#
+option: Clock
+command: Clock
+#
+option: Timer
+command: Timer
+#
+option: Climb
+command: Climb
+#
+option: PwrMop
+command: PwrMop
+#
+option: Mute
+command: Mute
+#
+option: Dec_Pwr
+command: Dec_Pwr
+#
+option: Inc_Pwr
+command: Inc_Pwr
+#
+option: Spiral
+command: Spiral
+#
+option: F_left
+command: F_left
+#
+option: F_right
+command: F_right
+#
+option: Dots
+command: Dots
+command: 3dots
+#
+option: Repeat
+command: Repeat
+#
+option: Diagnosis
+command: Diagnosis
+#
+option: Square
+command: Squere
+#
+option: Circle
+command: Circle
+#
+option: Normal
+command: Normal
+#
+option: Manual
+command: Manual
+#
+option: Delay
+command: Delay
+#
+option: Smart_Control
+command: Smart_Control
+#
+option: Zigzag
+command: Zigzag
+#
+option: BruteForceMode
+command: BruteForceMode

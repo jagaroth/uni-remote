@@ -1,0 +1,8 @@
+option: Power
+command: POWER
+#
+option: Speed+
+command: SPEED+
+#
+option: Speed-
+command: SPEED-

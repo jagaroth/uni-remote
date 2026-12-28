@@ -1,0 +1,124 @@
+option: Power
+command:Power
+#
+option: Play_Pause
+command: Play_Pause
+#
+option: Bluetooth
+command: Bluetooth
+#
+option: Reverse
+command: Reverse
+#
+option: Forware
+command: Forward
+#
+option: Vol_up
+command: Vol_up
+#
+option: Vol_down
+command: Vol_down
+command: Vol_dn
+#
+option: Mute
+command: Mute
+#
+option: EQ
+command: EQ
+#
+option: Bass
+command: Bass
+#
+option: Source
+command: Source
+command: Input
+#
+option: SS_On_Off
+command: SS_On_Off
+#
+option: Up
+command: Up
+#
+option: Down
+command: Down
+#
+option: Left
+command: Left
+#
+option: Right
+command: Right
+#
+option: Ok
+command: Ok
+#
+option: Pause
+command: Pause
+#
+option: Play
+command: Play
+#
+option: Stop
+command: Stop
+#
+option: Other
+command: Other
+#
+option: TV
+command: TV
+#
+option: HDMI
+command: HDMI
+#
+option: AUTO_VOLUME
+command: AUTO_VOLUME
+#
+option: WOOFER_LEVEL
+command: WOOFER_LEVEL
+#
+option: SOUND_EFECT
+command: SOUND_EFECT
+#
+option: BASS+
+command: BASS+
+#
+option: BASS-
+command: BASS-
+#
+option: Track_fwd
+command: Track_fwd
+#
+option: Track_back
+command: Track_back
+#
+option: Surround
+command: Surround
+#
+option: D_In
+command: D_In
+#
+option: USB_Random
+command: USB_Random
+#
+option: USB
+command: USB
+#
+option: AUX
+command: AUX
+#
+option: Bt_pair
+command: Bt_pair
+#
+option: Sound_effect
+command: Sound_effect
+#
+option: Sound
+command: Sound
+#
+option: Sound_control
+command: Sound_control
+#
+option: Woofer
+command: Woofer
+#
+option: Auto_POWER
+command: Auto_POWER

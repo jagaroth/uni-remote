@@ -1,0 +1,30 @@
+option: Up
+type: PART
+command: up
+command: Up
+#
+option: Down
+type: PART
+command: dwn
+command: Down
+#
+option: Left
+type: PART
+command: Left
+#
+option: Right
+type: PART
+command: Right
+#
+option: Back
+type: PART
+command: Back
+#
+option: Edit
+type: PART
+command: Edit
+#
+option: S_gas
+type: END
+command: S_gas
+#

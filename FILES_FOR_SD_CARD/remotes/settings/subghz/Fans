@@ -1,0 +1,16 @@
+option: Power
+type: END
+command: Power
+#
+option: Speed
+type: END
+command: Speed
+#
+option: Swing
+type: END
+command: Swing
+#
+options: Timer
+type: END
+command: Timer
+#

@@ -1,0 +1,92 @@
+option: STOP
+command: STOP
+command: Stop_button
+#
+option: Posterior Wash
+command: Posterior Wash
+#
+option: Front wash
+command: F Wash
+command: Front_wash
+command: Front
+#
+option: Rear_wash
+command: Rear_wash
+command: Rear
+#
+option: Dry wash area
+command: Dry wash area
+#
+option: Vortex wash
+command: Vortex wash
+command: Vortex_wash
+#
+option: Retract Nozzle shower
+command: Retract_Nozzle shower
+#
+option: Adjustable nozzle position back
+comand: Adjustable_nozzle_position_back
+#
+option: Adjustable nozzle position forward
+command: Adjustable_nozzle_position_forward
+#
+option: Oscillate during posterior wash
+command: Oscillate during posterior wash
+#
+option: Oscillate during fem wash
+command: Oscillate during fem wash
+#
+option: Oscillate during vortex
+command: Oscillate during vortex
+#
+option: Nozzle oscillation
+command: Nozzle_oscillation
+#
+option: Auto
+command: Auto
+#
+option: Deodorize off
+command: Deodorize off
+#
+option: Deodorize on
+command: Deodorize on
+#
+option: Water temperature
+command: Water temperature
+command: Adjustable_water_temperature
+#
+option: Down
+command: Down
+command: Pos_down
+#
+option: Seat Temp
+command: Seat Temp
+command: Adjustable_seat_temperature
+#
+option: Up
+command: Up
+option: Pos_up
+#
+option: SAVE
+command: SAVE
+#
+option: Warm_air_dryer
+command: Warm_air_dryer
+#
+option: Massage auto wash
+command: Massage_auto_wash
+#
+option: Deodorizer
+command: Deodorizer
+#
+option: Adjustable water pressure down
+command: Adjustable_water_pressure_down
+command: Pressure_down
+#
+option: Adjustable water pressure up
+command: Adjustable_water_pressure_up
+command: Pressure_up
+#
+option: Eco mode
+command: Eco_mode
+#

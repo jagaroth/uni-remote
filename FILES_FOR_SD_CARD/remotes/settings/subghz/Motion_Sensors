@@ -1,0 +1,20 @@
+option: Lock
+type: PART
+command: lock
+#
+option: Unlock
+type: PART
+command: unlock
+#
+option: Home
+type: PART
+command: home
+#
+option: SOS
+type: PART
+command: sos
+#
+option: 1ByOne
+type: PART
+command: 1ByOne
+#

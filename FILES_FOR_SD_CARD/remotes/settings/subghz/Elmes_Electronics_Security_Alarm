@@ -1,0 +1,8 @@
+option: On
+type: PART
+command: ON
+#
+option: Off
+type: PART
+command: OFF
+#

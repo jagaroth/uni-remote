@@ -1,0 +1,245 @@
+option: POWER
+command: POWER
+command: Power
+command: On
+#
+option: Rewind
+command: Rewind
+#
+option: Play
+command: Play
+#
+option: Pause
+command: Pause
+#
+option: Stop
+command: Stop
+#
+option: Fast_forward
+command: Fast_forward
+command: Fast_fo
+#
+option: Fast_back
+command: Fast_ba
+#
+option: Home
+command: Home
+#
+option: Back
+command: Back
+#
+option: Info
+command: Info
+#
+option: Ok
+command: Ok
+command: Enter
+#
+option: Up
+command: Up
+#
+option: Down
+command: Down
+#
+option: Left
+command: Left
+#
+option: Right
+command: Right
+#
+option: Volume_up
+command: Volume_up
+command: Vol_up
+command: Vol_Up
+command: VolumeUp
+command: Vol_up 
+#
+option: Volue_down
+command: Volume_down
+command: Vol_dn
+command: Vol_Down
+command: VOL-
+command: Vol_dwn
+#
+option: MUTE
+command: MUTE
+#
+option: Adjust
+command: Adjust
+#
+option: Options
+command: Options
+command: Settings
+command: Setup
+#
+option: Source
+command: Source
+command: Input
+command: Imput
+#
+option: Format
+command: Format
+#
+option: List
+command: List
+#
+option: Red
+command: Red
+#
+option: Green
+command: Green
+#
+option: Yellow
+command: Yellow
+#
+option: Blue
+command: Blue
+#
+option: Count_Days
+command: Count_Days
+#
+option: Actual_Date
+command: Actual_Date
+#
+option: Count_Time
+command: Count_Time
+#
+option: Green_Day
+command: Green_Day
+#
+option: Actual_Time
+command: Actual_Time
+#
+option: 1
+command: 1
+#
+option: 2
+command: 2
+#
+option: 3
+command: 3
+#
+option: 4
+command: 4
+#
+option: 5
+command: 5
+#
+option: 6
+comand: 6
+#
+option: 7
+command: 7
+#
+option: 8
+command: 8
+#
+option: 9
+command: 9
+#
+option: 0
+command: 0
+#
+option: Bright_up
+command: Bright_up
+#
+option: Bright_dn
+command: Bright_dn
+command: Bright_down
+#
+option: Exit
+command: Exit
+#
+option: Monitor_on
+command: Monitor_on
+#
+option: Monitor_off
+command: Monitor_off
+#
+option: 3D
+command: 3D
+#
+option: Num_alpha_toggle
+command: Num_alpha_toggle
+#
+option: Clear
+command: Clear
+#
+option: ARC
+command: ARC
+#
+opiton: Auto
+command: Auto
+#
+option: PSM
+command: PSM
+#
+option: W_BAL
+command: W_BAL
+#
+option: Menu
+command: Sign_menu
+command: Menu
+#
+option: Simplink
+command: Simplink
+#
+option: Pic_id_on
+command: Pic_id_on
+#
+option: Pic_id_off
+command: Pic_id_off
+#
+option: Energy_saving
+command: Energy_saving
+#
+option: Audio_Setup
+command: Audio_Setup
+#
+option: Position
+command: Position
+#
+option: Picture
+comand: Picure
+#
+option: Sound
+command: Sound
+#
+option: Default
+command: Default
+#
+option: Zoom
+command: Zoom
+#
+option: Recall
+command: Recall
+#
+option: Return
+command: Return
+#
+option: Aspect
+command: Aspect
+#
+option: Off_Timer
+command: Off_Timer
+#
+option: Function
+command: Function
+#
+option: Reverse
+command: Reverse
+#
+option: Forward
+command: Forward
+#
+option: Info
+command: Info
+#
+option: Display
+command: Display
+#
+option: Mode
+command: Mode
+#
+option: Size
+command: Size

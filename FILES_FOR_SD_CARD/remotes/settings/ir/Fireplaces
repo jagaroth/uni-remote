@@ -1,0 +1,34 @@
+option: Power
+command: POWER
+command: Power
+command: fire_power
+#
+option: Temp
+command: TEMP
+command: Temp
+#
+option: Colour_flame
+command: Color_Flame
+command: fire_flame
+#
+option: Light
+command: Light
+#
+option: Heat
+command: Heat
+command: Heater
+command_ fire_heat
+#
+option: Fire+
+command: FIRE+
+#
+option: Fire-
+command: FIRE-
+#
+option: Temp+
+command: TEMP+
+command: Up
+#
+option: Temp-
+command: TEMP-
+command: TEMP-

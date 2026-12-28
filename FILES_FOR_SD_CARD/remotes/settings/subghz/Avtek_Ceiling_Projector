@@ -1,0 +1,12 @@
+option: Up
+type: END
+command: UpAvtek_Ceiling_Projector
+#
+option: Down
+type: END
+command: Down
+#
+option: Stop
+type: END
+command: Stop
+#

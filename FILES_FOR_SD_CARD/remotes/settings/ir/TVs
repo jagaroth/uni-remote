@@ -1,0 +1,57 @@
+option: Power
+command: POWER
+command: Standby
+#
+option: Chanel_up
+command: Ch_prev
+#
+option: Chanel_down
+command: Ch_next
+#
+option: Volume_up
+command: Vol_up
+#
+option: Volume_down
+command: Vol_dn
+#
+option: Up
+command: Up
+#
+option: Down
+command: Down
+#
+option: Left
+command: Left
+#
+option: Right
+command: Right
+#
+option: Menu
+command: Menu
+#
+option: Exit
+command: Exit
+#
+option: Ok
+command: Ok
+#
+option: Source
+command: Source
+#
+option: Mute
+command: Mute
+#
+option: Guide
+command: Guide
+#
+option: Red
+command: Red
+#
+option: Green
+command: Green
+#
+option: Yello
+command: Yello
+#
+option: Blue
+command: Blue

@@ -1,0 +1,24 @@
+option: Lock
+type: PART
+command: lock
+command: Lock
+command: close
+#
+option: Unlock
+type: PART
+command: unlock
+command: Unlock
+command: open
+#
+option: Trunk
+type: PART
+command: Trunk
+#
+option: Left blink
+type: PART
+command: left_blink
+#
+option: Tesla charger port
+type: PART
+command: Tesla
+#

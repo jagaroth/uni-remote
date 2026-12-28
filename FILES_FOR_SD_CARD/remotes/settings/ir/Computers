@@ -1,0 +1,20 @@
+option: Main
+command: Main
+#
+option: Menu
+command: Menu
+#
+option: Play_pause
+command: Play_pause
+#
+option: Up
+command: Up
+#
+option: Down
+command: Down
+#
+option: Left
+command: Left
+#
+option: Right
+command: Right

@@ -1,0 +1,131 @@
+option: Low (speed 1)
+type: END
+command: Low
+command: 1
+command: low
+#
+option: Medium (speed 2)
+type: END
+command: Med
+command: med
+command: Medium
+command: 2
+command: medium
+#
+option: High (speed 3)
+type: END
+command: High
+command: 3
+command: high
+command: Hi
+#
+option: Speed 4
+type: END
+command: 4
+#
+option: Speed 5
+type: END
+command: 5
+#
+option: Speed 6
+type: END
+command: 6
+#
+option: Light
+type: PART
+command: Light
+command: light
+#
+option: Light on
+type: END
+command: light_on
+#
+option: Light up
+type: END
+command: light_up
+#
+option: Light down
+type: END
+command: light_down
+#
+option: Light off
+type: END
+command: light_off
+#
+option: Power off
+type: END
+command: Off
+command: off
+command: 0
+command: Stop
+#
+option: Fan on
+type: END
+command: on
+#
+option: Cool
+type: END
+command: Cool
+#
+option: Heat
+type: END
+command: Heat
+#
+option: Clock
+type: END
+command: Clock
+#
+option: Music
+type: END
+command: Music
+#
+option: Nightlight Modes
+type: PART
+command: Nightlight
+#
+option: Speed up
+type: PART
+command: Up
+#
+option: Speed down
+type: PART
+command: Down
+#
+option: Fan
+type: PART
+command: Fan
+command: Wind
+#
+option: Fan reverse
+type: PART
+command: reverse
+command: Reverse
+#
+option: Mute
+type: PART
+command: Mute
+#
+option: 1 hour
+type: END
+command: 1hour
+#
+option: 3 hour
+type: END
+command: 3hour
+#
+option: 6 hour
+type: END
+command: 6hour
+#
+option: Light colour
+type: START
+command: light_color
+#
+option: Light dimmer
+type: START
+command: light_dimmer
+#
+option: Generic fan
+type: START
+command: Generic
+#

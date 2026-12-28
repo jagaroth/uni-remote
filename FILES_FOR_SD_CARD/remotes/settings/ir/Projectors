@@ -1,0 +1,121 @@
+option: Power
+command: Power
+command: Power_On
+#
+option: Sources
+command: Sources
+command: Input
+command: Input_
+#
+option: Menu
+command: MENU
+command: Settings
+command: Menu
+#
+option: Up
+command: Up
+#
+option: Down
+command: Down
+#
+option: Left
+command: Left
+#
+option: Right
+command: Right
+#
+option: Ok
+command: Ok
+command: Enter
+#
+option: Vol_up
+command: Vol_up
+command: VOL+
+command: Vol+
+command: Vol_u
+command: command: Vol_UP
+command: V+
+#
+option: Vol_down
+command: Vol_down
+command: VOL-
+command: Vol_dn
+command: Vol-
+command: Vol_d
+command: V-
+#
+option: Mute
+command: Mute
+command: AV_Mute
+command: MUTE
+#
+option: Brightness
+command: Brightness
+#
+option: Contrast
+command: Contrast
+#
+option: Page+
+command: Page+
+command: PageDown
+#
+option: Page-
+command: Page-
+command: PageUp
+#
+option +
+command: +
+#
+option: -
+command: -
+#
+option: Standby
+command: Standby
+#
+option: On
+command: On
+#
+option: Off
+command: Off
+#
+option: Back
+command: Back
+#
+option: SubMenu
+command: SubMenu
+#
+option: Q_Menu
+command: Q_Menu
+#
+option: Focus+
+command: Focus+
+command: Focus_up
+#
+option: Focus-
+command: Focus-
+command: Focus_dwn
+#
+option: Zoom
+command: Zoom
+#
+option: Zoom+
+command: Zoom+
+command: Zoom_up
+command: ZoomIN
+#
+option: Zoom-
+command: Zoom-
+command: Zoom_dwn
+command: ZoomOUT
+#
+option: Home
+command: Home
+command: Esc
+command: Exit
+command: Menu_exit
+#
+option: Play_pause
+command: Play_pause
+#
+option: Stop
+command: Stop

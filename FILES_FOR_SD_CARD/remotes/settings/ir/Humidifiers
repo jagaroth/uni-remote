@@ -1,0 +1,130 @@
+option: power
+command: Power
+command: POWER
+command: Diff_pwr
+command: On-Off
+command: On_off
+command: On/Off
+#
+option: Time
+command: Time
+#
+option: Mist
+command: Mist
+command: Mist_settings
+#
+option: Humidity
+command: Humidity
+command: HUM_AUTO
+command: HumiLevel
+command: Humidity_lvl
+command: Humidi_stat
+#
+option: Humidity_off
+command: Hum_off
+#
+option: Fan_up
+command: Fan_up
+command: FAN+
+command: Speed_UP
+#
+option: Fan_down
+command: Fan_down
+command: FAN-
+command: Speed_DOWN
+#
+option: Fan
+command: Fan
+#
+option: Humidity_up
+command: Hum_up
+command: HUM+
+command: Pos
+#
+option: Humidity_down
+command: Hum_down
+command: HUM-
+command: Neg
+#
+option: Timer
+command: Timer
+command: TIMER
+#
+option: Auto
+command: Auto
+#
+option: Auto_off
+command: Auto_off
+#
+option: Info
+command: INFO
+#
+option: Fan_auto
+command: FAN_AUTO
+#
+option: Swing
+command: SWING
+command: Rotate
+command: Left_right
+#
+option: Fan_back
+command: FAN_BACK
+#
+option: Night
+command: NIGHT
+#
+option: MinMax
+command: MinMax
+#
+option: ChildLock
+command: ChildLock
+#
+option: Light
+command: Light
+command: Lighting
+command: Light_On
+#
+option: Light_cir
+command: Light_cir
+command: Light_Mode
+#
+option: Music
+command: Music
+#
+option: Heat_option
+command: Heat_option
+command: Heat
+#
+option: Condis
+command: Condis
+#
+option: Display
+command: Display
+#
+option: Sleep
+command: Sleep
+#
+option: Delay_start
+command: Delay_start
+#
+option: Delay_UP
+command: Delay_UP
+#
+option: Delay_DOWN
+command: Delay_DOWN
+#
+option: Anion
+command: Anion
+#
+option: Mode
+command: Mode
+#
+option: Lock
+command: Lock
+#
+option: Fresh
+command: Fresh
+#
+option: Fire_On
+command: Fire_On
+

@@ -1,0 +1,24 @@
+option: 2 hour
+type: PART
+command: 2
+#
+option: 4 hour
+type: PART
+command: 4
+#
+option: 30 min
+type: PART
+command: 30
+#
+option: 60 min
+type: PART
+command: 60
+#
+option: Off
+type: PART
+command: Off
+#
+option: On
+type: PART
+command: On
+#

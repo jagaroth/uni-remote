@@ -1,0 +1,128 @@
+option: 0
+type: END
+command: 0
+#
+option: 1
+type: END
+command: 1
+#
+option: 2
+type: END
+command: 2
+#
+option: 3
+type: END
+command: 3
+#
+option: 4
+type: END
+command: 4
+#
+option: 5
+type: END
+command: 5
+#
+option: 6
+type: END
+command: 6
+#
+option: 7
+type: END
+command: 7
+#
+option: 8
+type: END
+command: 8
+#
+option: 9
+type: END
+command: 9
+#
+option: Active
+type: END
+command: active
+#
+option: Back
+type: END
+command: back
+#
+option: Blue
+type: END
+command: blue
+#
+option: Chanel down
+type: END
+command: ch_dn
+#
+option: Chanel up
+type: END
+command: ch_up
+#
+option: Dash
+type: END
+command: dash
+#
+option: Down
+type: END
+command: RF_dn
+#
+option: Enter
+type: END
+command: enter
+#
+option: Exit
+type: END
+command: exit
+#
+option: Green
+type: END
+command: green
+#
+option: Guide
+type: END
+command: guide
+#
+option: Info
+type: END
+command: info
+#
+option: Left
+type: END
+command: left
+#
+option: List
+type: END
+command: list
+#
+option: Menu
+type: END
+command: menu
+#
+option: Previous
+type: END
+command: prev
+#
+option: Power
+type: END
+command: pwr
+#
+option: Red
+type: END
+command: red
+#
+option: Right
+type: END
+command: right
+#
+option: Select
+type: END
+command: select
+#
+option: Up
+type: END
+command: RF_up
+#
+option: Yellow
+type: END
+command: yellow
+#

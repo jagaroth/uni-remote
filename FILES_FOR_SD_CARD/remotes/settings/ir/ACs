@@ -1,0 +1,187 @@
+option: Power
+command: POWER
+command: Power_on
+command: ON
+command: PWR ON
+command: On_off
+#
+option: Off
+command: Off
+command: Off?
+#
+option: Heat
+command: Heat
+command: Heat_on
+command: Mode Heat
+command: Heat_80
+#
+option: Cool
+command: Cool
+command: Cool_on
+command: COOL MODE
+command: Cooler
+command: Mode Cool
+command: Cool_hi
+command: Cool_80
+#
+option: Temp+
+command: TEMP+
+command: Up
+command: Temp_up
+command: Temp_plus
+#
+option: Temp-
+command: TEMP-
+command: Down
+command: Temp_down
+command: Temp down
+#
+option: Mode
+command: Mode
+command: Fan_mode
+#
+option: Timer
+command: Timer
+command: TIMER_ON
+command: Sched_on
+#
+option: TIMER_OFF
+command: TIMER_OFF
+command: Sched_off
+#
+option: TIMER_CANCEL
+command: TIMER_CANCEL
+command: Timer Clear
+#
+option: Turbo
+command: Turbo
+#
+option: Swing
+command: Swing
+command: Swing_on
+#
+option: Fan
+command: Fan
+command: FAN MODE
+command: Fanspeed
+command: Fan_auto
+command: Mode Fan
+command: Fan_3
+command: Fan_speed
+command: Fan+
+command: Speed
+command: Speed_auto
+command: Fan _Speed
+command: Auto_fan
+command: Wind_Speed
+command: On_fan
+#
+option: FAN_ONLY
+command: FAN_ONLY
+#
+option: Sleep
+command: Sleep
+#
+option: Light
+command: Light
+command: Led
+#
+option: MAX ON
+command: MAX ON
+command: HIGH
+command: High
+command: High power
+#
+option: MAX OFF
+command: MAX OFF
+command: LOW
+command: Low
+#
+option: DIM DISPLAY
+command: DIM DISPLAY
+#
+option: AUTO MODE
+command: AUTO MODE
+command: Mode Auto
+command: Mode_auto
+#
+option: UP_DOWN VENT
+command: UP_DOWN VENT
+command: SWING_VERTICAL
+command: Vent Angle
+command: Flap
+#
+option: RIGHT_LEFT VENT
+command: RIGHT_LEFT VENT
+command: SWING_HORIZONTAL
+command: Vent Angle
+command: Flap
+#
+option: Humidity
+command: Humidity
+#
+option: Nightmode
+command: Nightmode
+#
+option: air
+command: air
+#
+option: Dry
+command: Dry
+command: Mode Dry
+command: MODE_DRY
+command: Dry_80
+#
+option: Fan_high+
+command: Fan_high
+command: Fan+
+command: Speed_hi
+command: FanFaster
+command: Fan_up
+#
+option: Fan_mid
+command: Fan_mid
+command: Speed_med
+#
+option: Fan_low-
+command: Fan_low
+command: Fan-
+command: Speed_low
+command: FanSlower
+command: Fan_down
+#
+option: Self Clean
+command: Self Clean
+#
+option: Direct
+command: Direct
+#
+option: Swing_off
+command: Swing_off
+#
+option: SwingWide
+command: SwingWide
+#
+option: SwingNarrow
+command: SwingNarrow
+#
+option: ECONOMY
+command: ECONOMY
+Command: Eco
+command: Money Saver
+command: Energy_Saver
+#
+option: Powerful
+command: Powerful
+#
+option: Cancel
+command: Cancel
+#
+option: Cool_lo
+command: Cool_lo
+#
+option: Display
+command: Display
+#
+option: Remote
+command: Remote

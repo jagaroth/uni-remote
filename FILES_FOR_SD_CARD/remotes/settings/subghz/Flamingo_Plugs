@@ -1,0 +1,40 @@
+option: A_ON
+type: START
+command: A_ON
+#
+option: A_Off
+type: START
+command: A_Off
+#
+option: B_ON
+type: START
+command: B_ON
+#
+option: B_OFF
+type: START
+command: B_OFF
+#
+option: C_ON
+type: START
+command: C_ON
+#
+option: C_OFF
+type: START
+command: C_OFF
+#
+option: D_ON
+type: START
+command: D_ON
+#
+option: D_OFF
+type: START
+command: D_OFF
+#
+option: Master_ON
+type: START
+command: Master_ON
+#
+option: Master_OFF
+type: START
+command: Master_OFF
+#

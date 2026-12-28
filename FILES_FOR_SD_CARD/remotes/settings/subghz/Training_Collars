@@ -1,0 +1,12 @@
+option: Shock
+type: PART
+command: Shock
+#
+option: Sound
+type: PART
+command: Sound
+#
+option: Vibrate
+type: PART
+command: Vibrate
+#

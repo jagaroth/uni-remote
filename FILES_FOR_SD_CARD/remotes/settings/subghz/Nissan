@@ -1,0 +1,8 @@
+option: Skyline open
+type: PART
+command: open
+#
+option: Skyline close
+type: PART
+command: close
+#

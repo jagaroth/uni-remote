@@ -1,0 +1,32 @@
+option: On
+type: PART
+command: on
+command: On
+command: ON
+#
+option: Off
+type: PART
+command: off
+command: Off
+command: OFF
+#
+option: 1
+type: END
+command: 1
+#
+option: 2
+type: END
+command: 2
+#
+#option: 3
+type: END
+command: 3
+#
+#option: 4
+type: END
+command: 4
+#
+#option: 5
+type: END
+command: 5
+#

@@ -1,0 +1,259 @@
+option: POWER
+command: POWER
+command: Xbox_POWER
+#
+option: On
+command: On
+#
+option: Off
+command: Off
+#
+option: Enter
+command: Enter
+#
+option: OK
+command: OK
+#
+option: Left
+command: left
+command: Xbox_left
+#
+option: Right
+command: Right
+command: Xbox_right
+#
+option: Up
+command: Up
+command: Xbox_up
+#
+option: Down
+command: Down
+command: Xbox_down
+#
+option: Back
+command: Xbox_back
+command: Back
+#
+option: Play
+command: Play
+#
+option: Pause
+command: Pause
+#
+option: Play_pause
+command: Play_pause
+command: Play_Pause
+#
+option: Mute
+command: Mute
+#
+option: Stop
+command: Stop
+#
+option: Previous
+command: Previous
+command: Prev
+#
+option: Prev_chapter
+command: Prev_chapter
+#
+option: Next
+command: Next
+#
+option: Next_chapter
+command: Next_chapter
+#
+option: Eject
+command: Eject
+#
+option: Rewind
+command: Rewind
+#
+option: Fast_forward
+command: Fast_forward
+command: FFwd
+command: Fast_Forward
+#
+option: Skip_Fwd
+command: Skip_Fwd
+#
+option: Skip_Back
+command: Skip_Back
+#
+option: Forward
+command: Forward
+#
+option: Menu
+command: Menu
+#
+option: Home
+command: Home
+#
+option: Top_menu
+command: Top_menu
+#
+option: Display
+command: Display
+#
+option: CH+
+command: CH+
+#
+option: CH-
+command: CH-
+#
+option: VOL+
+command: VOL+
+command: Vol_Up
+command: Vol_up
+#
+option: VOL-
+command: VOL-
+command: Vol_Down
+command: Vol_dn
+#
+option: Subtitle
+command: Subtitle
+command: Captions
+#
+option: Y-Triangle
+command: Triangle
+command: Y
+#
+option: X-Square
+command: Square
+command: X
+#
+option: B-Circle
+command: Circle
+command: B
+#
+option: A-Cross
+command: Cross
+command: A
+#
+option: Start
+command: Start
+#
+option: Select
+command: Select
+command: Xbox_select
+#
+option: View
+command: View
+#
+option: Guide
+command: Guide
+#
+option: L1
+command: L1
+#
+option: L2
+command: L2
+#
+option: L3
+command: L3
+#
+option: R1
+command: R1
+#
+option: R2
+command: R2
+#
+option: R3
+command: R3
+#
+option: Return
+command: Return
+#
+option: A_b
+command: A_b
+#
+option: Time
+command: Time
+#
+option: Clear
+command: Clear
+#
+option: Slow_rw
+command: Slow_rw
+#
+option: Slow_ff
+command: Slow_ff
+#
+option: Repeat
+command: Repeat
+#
+option: Program
+command: Program
+#
+option: Angle
+command: Angle
+#
+option: Shuffle
+command: Shuffle
+#
+option: Audio
+command: Audio
+#
+option: 0
+command: 0
+#
+option: 1
+command: 1
+#
+option: 3
+command: 3
+#
+option:4
+command: 4
+#
+option: 5
+command: 5
+#
+option: 6
+command: 6
+#
+option: 7
+command: 7
+#
+option: 8
+command: 8
+#
+option: 9
+command: 9
+#
+option: Dvd_menu
+command: Dvd_menu
+#
+option: Title
+command: Title
+#
+option: Info
+command: Info
+#
+option: Windows_media
+command: Windows_media
+#
+option: Open
+command: Open
+#
+option: Close
+command: Close
+#
+option: Record
+command: Record
+#
+option: Oneguide
+command: Oneguide
+#
+option: movies
+command: Xbox_movies
+#
+option: tv_shows
+command: Xbox_tv_shows
+#
+option: PokemonSilverMysteryGiftLink
+command: PkmnSlvrMystGftLink
+#
+option: CDi/TV
+command: CDi/TV

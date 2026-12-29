@@ -3,14 +3,14 @@
 An automated universal remote for the Lilygo T-Ember CC1101
 
 Jus Godden 2026 (IR and Sub-Ghz engine adapted from Bruce firmware)
+
+Youtube video example of the firmware in action... [https://youtu.be/Edhy551fb2Q](https://youtu.be/Edhy551fb2Q "https://youtu.be/Edhy551fb2Q")  
  
 This Universal Remote has a feature that can be used when not knowing the exact make and model of a target device. This is achieved by automatically performing the same chosen function/button for every similar devices recorded in the storage.
 
 There is also a fun “Sonic Probe” option, that when enabled, as long as the files are set up correctly for the SD Card, the firmware will play brief Doctor Who style sonic screwdriver like sounds when selecting menu items!  
   
 Installation instructions: After flashing the firmware to the Lilygo T-Embed or installing using M5 Launcher. Also download and extract the "FILES_FOR_SD_CARD.zip". Place the extracted "remotes" folder onto the main/root directory of the SD Card.  
-
-Youtube video example of the firmware in action... [https://youtu.be/Edhy551fb2Q](https://youtu.be/Edhy551fb2Q "https://youtu.be/Edhy551fb2Q")  
 
 Regarding the automatic universal remote feature, for example, you can select “TV’s” and select “Off” and the app will send the “Off” signal for all the models in the database in the hope that one of the models in the database matches the target television.  
      
